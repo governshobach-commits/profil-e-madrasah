@@ -181,7 +181,7 @@
         <!-- Desktop Nav -->
         <nav class="hidden md:flex items-center gap-1 lg:gap-2">
           <button type="button" data-nav="home" onclick="navigateTo('home')" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-emerald-950 hover:bg-emerald-50 transition-colors">Beranda</button>
-          <button type="button" data-nav="programs" onclick="jumpToSection('section-programs')" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 transition-colors">10 Program</button>
+          <button type="button" data-nav="programs" onclick="jumpToSection('section-programs')" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 transition-colors">11 Program</button>
           <button type="button" data-nav="visimisi" onclick="jumpToSection('section-visimisi')" class="nav-btn px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 transition-colors">Visi &amp; Misi</button>
           <button type="button" onclick="openPmbmModal()" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-amber-700 hover:bg-amber-50 transition-colors">Info PMBM</button>
         </nav>
@@ -203,7 +203,7 @@
     <div id="mobile-menu" class="hidden md:hidden border-t border-emerald-900/10 bg-white/95 backdrop-blur-lg">
       <div class="px-4 py-3 space-y-1">
         <button type="button" onclick="navigateTo('home'); toggleMobileMenu(false)" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold text-emerald-950 hover:bg-emerald-50">Beranda</button>
-        <button type="button" onclick="jumpToSection('section-programs'); toggleMobileMenu(false)" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50">10 Program Unggulan</button>
+        <button type="button" onclick="jumpToSection('section-programs'); toggleMobileMenu(false)" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50">11 Program Unggulan</button>
         <button type="button" onclick="jumpToSection('section-visimisi'); toggleMobileMenu(false)" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-emerald-50">Visi &amp; Misi</button>
         <button type="button" onclick="openPmbmModal(); toggleMobileMenu(false)" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold text-amber-700 hover:bg-amber-50">Info PMBM 2027-2028</button>
       </div>
@@ -246,7 +246,7 @@
             <div class="mt-8 flex flex-wrap items-center gap-3.5 animate-fade-up" style="animation-delay: 300ms;">
               <button type="button" onclick="jumpToSection('section-programs')" class="btn-shimmer inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-500 text-emerald-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/25 hover:scale-[1.03] active:scale-[0.98] transition-transform">
                 <i data-lucide="compass" class="w-5 h-5"></i>
-                Jelajahi 10 Program
+                Jelajahi 11 Program
               </button>
               <button type="button" onclick="openPmbmModal()" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md text-white font-bold text-sm sm:text-base transition-all">
                 <i data-lucide="sparkles" class="w-5 h-5 text-amber-300"></i>
@@ -272,7 +272,7 @@
               <i data-lucide="layout-grid" class="w-5 h-5"></i>
             </div>
             <div>
-              <div class="text-xl sm:text-2xl font-extrabold text-emerald-950">10</div>
+              <div class="text-xl sm:text-2xl font-extrabold text-emerald-950">11</div>
               <div class="text-xs font-medium text-slate-600">Menu Program</div>
             </div>
           </div>
@@ -370,7 +370,7 @@
                 <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
                 Eksplorasi Kegiatan
               </div>
-              <h2 class="text-2xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">10 Menu E-Madrasah</h2>
+              <h2 class="text-2xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">11 Menu E-Madrasah</h2>
               <p class="mt-2 text-sm sm:text-base text-slate-600">Pilih salah satu menu di bawah ini untuk langsung melihat galeri foto dan video kegiatan yang telah diunggah oleh Admin Madrasah.</p>
             </div>
             <div class="relative w-full md:w-72">
@@ -379,7 +379,7 @@
             </div>
           </div>
 
-          <div id="menu-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-5"></div>
+          <div id="menu-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5"></div>
         </div>
       </section>
 
@@ -432,7 +432,7 @@
         </div>
       </div>
 
-      <!-- Horizontal Quick Switcher for all 10 Menus -->
+      <!-- Horizontal Quick Switcher for all 11 Menus -->
       <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-6" id="category-pill-bar"></div>
 
       <!-- Category Header Banner -->
@@ -488,7 +488,7 @@
             Sesi Admin Aktif
           </div>
           <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Panel Kelola E-Madrasah</h1>
-          <p class="text-sm text-emerald-100/85 mt-1">Unggah foto &amp; video untuk 10 menu madrasah, atur Visi Misi, Banner, Brosur &amp; Link Pendaftaran PMBM 2027-2028.</p>
+          <p class="text-sm text-emerald-100/85 mt-1">Unggah foto &amp; video untuk 11 menu madrasah, atur Visi Misi, Banner, Brosur &amp; Link Pendaftaran PMBM 2027-2028.</p>
         </div>
         <div class="relative flex flex-wrap gap-2.5">
           <button type="button" onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-sm font-bold transition-colors">
@@ -1116,6 +1116,17 @@
         gradient: 'from-sky-600 to-blue-700',
         softBg: 'bg-sky-100 text-sky-700',
         ring: 'hover:border-sky-300'
+      },
+      {
+        id: 'phbn',
+        num: '11',
+        title: 'Kegiatan PHBN',
+        subtitle: 'Peringatan Hari Besar Nasional',
+        desc: 'Dokumentasi peringatan HUT Kemerdekaan RI, Hari Pendidikan Nasional, Hari Pahlawan, Hari Santri Nasional, dan hari besar nasional lainnya.',
+        icon: 'flag',
+        gradient: 'from-red-600 to-rose-700',
+        softBg: 'bg-red-100 text-red-700',
+        ring: 'hover:border-red-300'
       }
     ];
 
@@ -1966,7 +1977,7 @@
       document.getElementById('edit-media-category').innerHTML = optionsHtml;
       const filterEl = document.getElementById('manage-category-filter');
       const prev = filterEl.value || 'all';
-      filterEl.innerHTML = `<option value="all">Semua 10 Menu</option>` + optionsHtml;
+      filterEl.innerHTML = `<option value="all">Semua 11 Menu</option>` + optionsHtml;
       filterEl.value = prev;
     }
 
